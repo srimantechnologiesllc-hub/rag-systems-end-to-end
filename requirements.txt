@@ -1,0 +1,12 @@
+# Python 3.12 or newer. Lesson 14 has its own requirements: see lesson14_eval_frameworks/.
+anthropic
+sentence-transformers   # pulls in PyTorch
+numpy
+rank_bm25               # lesson 8
+langchain==1.5.*        # lessons 26-27
+langchain-core==1.8.*
+langchain-text-splitters
+langchain-anthropic
+langchain-huggingface
+langgraph
+langsmith               # lesson 28

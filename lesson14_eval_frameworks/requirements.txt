@@ -1,0 +1,5 @@
+# Pinned: unpinned installs can pull an old deepeval
+ragas==0.4.4
+deepeval==4.3.4
+openai
+pytest
